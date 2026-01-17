@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestion Bibliothèque</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- jsPDF & AutoTable -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.31/jspdf.plugin.autotable.min.js"></script>
+</head>
+
+<body>
+    <div id="app" class="app-container">
+        <!-- Sidebar and Navbar will be injected here via JS if logged in -->
+        <!-- Login Form will be shown if not logged in -->
+        <div id="auth-view" class="auth-view hidden">
+            <!-- Login Content -->
+        </div>
+
+        <div id="main-view" class="main-view hidden">
+            <aside id="sidebar" class="sidebar">
+                <!-- Sidebar Content -->
+            </aside>
+            <div class="content-wrapper">
+                <nav id="navbar" class="navbar">
+                    <!-- Navbar Content -->
+                </nav>
+                <main id="main-content" class="main-content">
+                    <!-- Dashboard or CRUD Views -->
+                </main>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>
